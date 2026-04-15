@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>SwiftTransitWay Tracking</title>
+    <title>Coreaexxpressdelivery Tracking</title>
     <!-- Dependencies -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
     
@@ -140,7 +140,7 @@
     <header class="main-header">
         <a href="{{ url('/') }}" class="header-logo">
             <div class="logo-icon"><i class="fas fa-cube"></i></div>
-            SwiftTransitWay
+            Coreaexxpressdelivery
         </a>
         
         <!-- Desktop Nav -->

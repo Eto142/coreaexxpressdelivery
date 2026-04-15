@@ -12,7 +12,7 @@
 <div style="background: #003366; padding: 20px; text-align: center;">
    <img 
   src="{{ asset('wp-content/uploads/2022/04/Screenshot_20231009_092214-150x150.png') }}"
-  alt="swifttransitway Official Logo"
+  alt="Coreaexxpressdelivery Official Logo"
   width="160"
   height="auto"
   style="display:block;margin:auto;"
@@ -31,7 +31,7 @@
 
             <!-- Footer -->
             <div style="background: #f8f8f8; padding: 15px; text-align: center; font-size: 12px; color: #777777;">
-                &copy; {{ date('Y') }} swifttransitway. All rights reserved.
+                &copy; {{ date('Y') }} Coreaexxpressdelivery. All rights reserved.
             </div>
 
         </div>

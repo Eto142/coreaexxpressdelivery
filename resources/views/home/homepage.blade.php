@@ -716,7 +716,7 @@ body {
 <!-- Features Section -->
 <div class="trust-section">
     <div class="trust-container">
-        <div class="badge-pill-light">Why SwiftTransitWay</div>
+        <div class="badge-pill-light">Why Coreaexxpressdelivery</div>
         <h2 class="section-title">Tracking You Can Trust</h2>
         <p class="section-desc">Built for International logistics — fast, reliable, and transparent.</p>
 
@@ -765,7 +765,7 @@ body {
     <div class="banner-overlay"></div>
     <div class="banner-content">
         <h2 class="banner-title">From Pickup to Your Doorstep</h2>
-        <p style="font-size: 1.125rem; color: #d1d5db; max-width: 600px; margin: 0 auto;">SwiftTransitWay keeps you informed at every stage — know when your package is picked up, in transit, out for delivery, and when it arrives.</p>
+        <p style="font-size: 1.125rem; color: #d1d5db; max-width: 600px; margin: 0 auto;">Coreaexxpressdelivery keeps you informed at every stage — know when your package is picked up, in transit, out for delivery, and when it arrives.</p>
         <div class="banner-checks">
             <span><i class="far fa-check-circle"></i> Live GPS on a map</span>
             <span><i class="far fa-check-circle"></i> Complete delivery timeline</span>
@@ -780,7 +780,7 @@ body {
 <div class="testimonials-section">
     <div class="badge-pill-light">Testimonials</div>
     <h2 class="section-title">What Our Users Say</h2>
-    <p class="section-desc">See what our customers have to say about SwiftTransitWay.</p>
+    <p class="section-desc">See what our customers have to say about Coreaexxpressdelivery.</p>
 
     <div class="testimonials-grid">
         <div class="testimonial-card">
@@ -847,7 +847,7 @@ body {
                     <div class="contact-icon"><i class="far fa-envelope"></i></div>
                     <div>
                         <h5 style="margin: 0 0 0.25rem 0; font-size: 1rem;">Email</h5>
-                        <p style="margin: 0; color: var(--text-muted);">support@swifttransitway.online</p>
+                        <p style="margin: 0; color: var(--text-muted);">support@Coreaexxpressdelivery.online</p>
                     </div>
                 </div>
                 <div class="contact-item">

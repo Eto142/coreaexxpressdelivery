@@ -113,7 +113,7 @@
         <div class="footer-column">
             <a href="{{ url('/') }}" class="footer-logo">
                 <div class="logo-icon"><i class="fas fa-cube"></i></div>
-                SwiftTransitWay
+                Coreaexxpressdelivery
             </a>
             <p class="footer-desc">The modern package tracking platform that keeps you informed every step of the way.</p>
         </div>
@@ -133,7 +133,7 @@
             <h4>Support</h4>
             <ul class="footer-links">
                 <li><a href="#contact">Contact Us</a></li>
-                <li><a href="mailto:support@swifttransitway.online">support@swifttransitway.online</a></li>
+                <li><a href="mailto:support@Coreaexxpressdelivery.online">support@Coreaexxpressdelivery.online</a></li>
                 <li><a href="tel:+123456789">+123456789</a></li>
             </ul>
         </div>
@@ -149,7 +149,7 @@
     </div>
     
     <div class="footer-bottom">
-        &copy; {{ date('Y') }} SwiftTransitWay. All rights reserved.
+        &copy; {{ date('Y') }} Coreaexxpressdelivery. All rights reserved.
     </div>
 </footer>
 
