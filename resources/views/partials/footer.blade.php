@@ -133,7 +133,7 @@
             <h4>Support</h4>
             <ul class="footer-links">
                 <li><a href="#contact">Contact Us</a></li>
-                <li><a href="mailto:support@Coreaexxpressdelivery.online">support@Coreaexxpressdelivery.online</a></li>
+                <li><a href="mailto:support@Coreaexxpressdelivery.com">support@Coreaexxpressdelivery.com</a></li>
                 <li><a href="tel:+123456789">+123456789</a></li>
             </ul>
         </div>

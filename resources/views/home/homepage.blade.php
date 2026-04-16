@@ -833,7 +833,7 @@ body {
                 <i class="fas fa-box" style="margin-right: 8px;"></i> Real-Time Package Tracking
             </div>
             <h1 class="hero-title">Know Where Your <br><span class="text-orange">Package</span> Is, <br>Every Step.</h1>
-            <p class="hero-desc">Enter your tracking code and instantly see live GPS location, delivery timeline, and package details — no account needed.</p>
+            <p class="hero-desc">Enter your tracking code and instantly see live GPS location, delivery timeline, and package details  no account needed.</p>
             
             <form action="{{ url('/track-now') }}" method="GET">
                 <div class="tracking-form">
@@ -905,7 +905,7 @@ body {
         <div class="step-content">
             <div class="step-number">02</div>
             <h3 class="step-title">Enter the Code</h3>
-            <p class="step-desc">Paste the tracking code in the search box on this page — no account needed.</p>
+            <p class="step-desc">Paste the tracking code in the search box on this page  no account needed.</p>
         </div>
         <div class="step-image">
             <img src="{{ asset('assets/images/landing-tracking-D1fcp2A6.jpg') }}" alt="Tracking App on Phone" style="object-fit: contain; max-height: 500px;">
@@ -930,7 +930,7 @@ body {
     <div class="trust-container">
         <div class="badge-pill-light">Why Coreaexxpressdelivery</div>
         <h2 class="section-title">Tracking You Can Trust</h2>
-        <p class="section-desc">Built for International logistics — fast, reliable, and transparent.</p>
+        <p class="section-desc">Built for International logistics  fast, reliable, and transparent.</p>
 
         <div class="features-grid">
             <div class="feature-card">
@@ -942,7 +942,7 @@ body {
             <div class="feature-card">
                 <div class="feature-icon"><i class="far fa-clock" style="color:var(--primary-orange);"></i></div>
                 <h4 class="feature-title">Delivery Timeline</h4>
-                <p class="feature-desc">Every step from pickup to your door — clearly laid out.</p>
+                <p class="feature-desc">Every step from pickup to your door  clearly laid out.</p>
             </div>
             
             <div class="feature-card">
@@ -977,7 +977,7 @@ body {
     <div class="banner-overlay"></div>
     <div class="banner-content">
         <h2 class="banner-title">From Pickup to Your Doorstep</h2>
-        <p style="font-size: 1.125rem; color: #d1d5db; max-width: 600px; margin: 0 auto;">Coreaexxpressdelivery keeps you informed at every stage — know when your package is picked up, in transit, out for delivery, and when it arrives.</p>
+        <p style="font-size: 1.125rem; color: #d1d5db; max-width: 600px; margin: 0 auto;">Coreaexxpressdelivery keeps you informed at every stage  know when your package is picked up, in transit, out for delivery, and when it arrives.</p>
         <div class="banner-checks">
             <span><i class="far fa-check-circle"></i> Live GPS on a map</span>
             <span><i class="far fa-check-circle"></i> Complete delivery timeline</span>
@@ -1059,14 +1059,14 @@ body {
                     <div class="contact-icon"><i class="far fa-envelope"></i></div>
                     <div>
                         <h5 style="margin: 0 0 0.25rem 0; font-size: 1rem;">Email</h5>
-                        <p style="margin: 0; color: var(--text-muted);">support@Coreaexxpressdelivery.online</p>
+                        <p style="margin: 0; color: var(--text-muted);">support@Coreaexxpressdelivery.com</p>
                     </div>
                 </div>
                 <div class="contact-item">
                     <div class="contact-icon"><i class="far fa-clock"></i></div>
                     <div>
                         <h5 style="margin: 0 0 0.25rem 0; font-size: 1rem;">Support Hours</h5>
-                        <p style="margin: 0; color: var(--text-muted);">24/7 — We're always here for you</p>
+                        <p style="margin: 0; color: var(--text-muted);">24/7  We're always here for you</p>
                     </div>
                 </div>
             </div>
