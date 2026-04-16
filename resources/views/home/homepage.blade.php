@@ -155,10 +155,11 @@ body {
 
 .features-checks {
     display: flex;
-    gap: 1.5rem;
+    gap: 1rem;
     color: #9ca3af;
     font-size: 0.875rem;
     align-items: center;
+    flex-wrap: wrap;
 }
 
 .features-checks i {
@@ -609,6 +610,217 @@ body {
     text-align: center;
     padding: 6rem 2rem;
     color: white;
+}
+
+/* ── Responsive: small tablets (≤ 768px) ── */
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 4rem 1.25rem 7rem 1.25rem;
+    }
+    .hero-title {
+        font-size: 2.75rem;
+    }
+    .section-title {
+        font-size: 2rem;
+    }
+    .banner-title {
+        font-size: 2.25rem;
+    }
+    .process-section {
+        padding: 5rem 1.25rem 2rem;
+    }
+    .trust-section {
+        padding: 4rem 1.25rem;
+    }
+    .testimonials-section {
+        padding: 4rem 1.25rem;
+    }
+    .contact-section {
+        padding: 4rem 1.25rem;
+    }
+    .faq-section {
+        padding: 4rem 1.25rem;
+    }
+    .ready-cta {
+        padding: 4rem 1.25rem;
+    }
+    .banner-section {
+        padding: 4rem 1.25rem;
+    }
+    .stats-section {
+        margin-top: -40px;
+        padding: 0 1.25rem;
+    }
+    .step-row {
+        gap: 2rem;
+        margin-bottom: 4rem;
+    }
+    .step-number {
+        font-size: 4rem;
+    }
+    .step-title {
+        font-size: 1.6rem;
+    }
+    .banner-checks {
+        gap: 1rem;
+    }
+}
+
+/* ── Responsive: mobile (≤ 576px) ── */
+@media (max-width: 576px) {
+    .hero-section {
+        padding: 3.5rem 1rem 6rem 1rem;
+    }
+    .hero-title {
+        font-size: 2.1rem;
+        letter-spacing: -0.01em;
+    }
+    .hero-desc {
+        font-size: 1rem;
+    }
+    /* Stack tracking form vertically on small screens */
+    .tracking-form {
+        flex-direction: column;
+        padding: 0.5rem;
+        gap: 0.5rem;
+        border-radius: 12px;
+    }
+    .tracking-input {
+        border-radius: 6px;
+        padding: 0.875rem 1rem;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .tracking-btn {
+        border-radius: 6px;
+        justify-content: center;
+        padding: 0.875rem 1rem;
+        width: 100%;
+        box-sizing: border-box;
+    }
+    .features-checks {
+        flex-direction: column;
+        gap: 0.6rem;
+    }
+    /* Stats */
+    .stats-section {
+        margin-top: -20px;
+        padding: 0 1rem;
+    }
+    .stats-grid {
+        gap: 0.75rem;
+    }
+    .stat-card {
+        padding: 1.25rem 1rem;
+    }
+    .stat-number {
+        font-size: 1.75rem;
+    }
+    /* Sections */
+    .section-title {
+        font-size: 1.65rem;
+    }
+    .section-desc {
+        font-size: 1rem;
+    }
+    /* Process steps */
+    .process-section {
+        padding: 4rem 1rem 1rem;
+    }
+    .step-number {
+        font-size: 3rem;
+    }
+    .step-title {
+        font-size: 1.4rem;
+    }
+    .step-desc {
+        font-size: 1rem;
+    }
+    .step-row {
+        gap: 1.5rem;
+        margin-bottom: 3rem;
+    }
+    /* Feature cards */
+    .trust-section {
+        padding: 3.5rem 1rem;
+    }
+    .features-grid {
+        margin-top: 2.5rem;
+        gap: 1rem;
+    }
+    .feature-card {
+        padding: 1.75rem 1.25rem;
+    }
+    /* Banner */
+    .banner-section {
+        padding: 3.5rem 1rem;
+    }
+    .banner-title {
+        font-size: 1.75rem;
+    }
+    .banner-checks {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.6rem;
+        padding: 0 0.5rem;
+        text-align: left;
+    }
+    /* Testimonials */
+    .testimonials-section {
+        padding: 3.5rem 1rem;
+    }
+    .testimonial-card {
+        padding: 1.75rem 1.25rem;
+    }
+    /* Contact */
+    .contact-section {
+        padding: 3.5rem 1rem;
+    }
+    .contact-container {
+        gap: 2.5rem;
+    }
+    .contact-form-card {
+        padding: 1.5rem 1.25rem;
+    }
+    /* FAQ */
+    .faq-section {
+        padding: 3.5rem 1rem;
+    }
+    .faq-container {
+        margin-top: 2rem;
+    }
+    .faq-question {
+        padding: 1.25rem 1rem;
+        font-size: 0.9rem;
+    }
+    /* Ready CTA */
+    .ready-cta {
+        padding: 3.5rem 1rem;
+    }
+    .ready-cta .section-title {
+        font-size: 1.65rem;
+    }
+}
+
+/* ── Responsive: very small phones (≤ 380px) ── */
+@media (max-width: 380px) {
+    .hero-title {
+        font-size: 1.85rem;
+    }
+    .stat-number {
+        font-size: 1.5rem;
+    }
+    .section-title {
+        font-size: 1.5rem;
+    }
+    .banner-title {
+        font-size: 1.5rem;
+    }
+    .badge-pill-light,
+    .badge-pill {
+        font-size: 0.8rem;
+        padding: 0.35rem 0.9rem;
+    }
 }
 
 </style>
